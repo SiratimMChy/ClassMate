@@ -65,8 +65,12 @@ node_modules/
 # dotenv environment variables file
 .env
 
-# Local secrets — copy from firebaseConfig.example.js
+# Local secrets — copy from .env.example
 firebaseConfig.js
+.env.local
+.next/
+dist/
+dist-ssr/
 
 # dataconnect generated files
 .dataconnect
